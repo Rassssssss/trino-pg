@@ -1,0 +1,12 @@
+# Docker volumes (не коммитим данные БД)
+.git/
+*.log
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Локальные данные (создаются docker compose)
+pgdata/
+trino_data/
